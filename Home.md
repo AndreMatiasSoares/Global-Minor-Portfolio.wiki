@@ -10,4 +10,5 @@ Experienced across diverse sectors, I am an enthusiastic and eager thinker who o
 As a developer, I mainly work with C# but can certainly handle other languages.
 I am a dynamic person who likes working in a team, I also radiate these skills during my activities of soccer and basketball. Achieving things together gives me energy.
 
+I expect this minor to provide valuable insights into the IT sector, helping me expand my knowledge and technical expertise. Additionally, I look forward to discovering the cultural diversity among the various nationalities involved in this global minor project, which will enhance my understanding of how different perspectives shape the industry.
 
