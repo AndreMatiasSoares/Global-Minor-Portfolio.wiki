@@ -16,6 +16,6 @@ Work Philosophy:
 
 I believe that teamwork is essential, and I place great importance on creating a collaborative environment where everyone feels comfortable and valued. When approaching projects, I like to start by organizing my thoughts through writing and sketching, ensuring I have a clear roadmap. What excites me most about the IT industry is the limitless potential to create innovative programs.
 
-[André Soares CV-Resume.pdf](https://github.com/user-attachments/files/16993331/Andre.Soares.CV.pdf)
+Resume: [André Soares CV-Resume.pdf](https://github.com/user-attachments/files/16993331/Andre.Soares.CV.pdf)
 
 
