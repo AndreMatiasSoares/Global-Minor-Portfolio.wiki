@@ -12,6 +12,9 @@ I am a dynamic person who likes working in a team, I also radiate these skills d
 
 I expect this minor to provide valuable insights into the IT sector, helping me expand my knowledge and technical expertise. Additionally, I look forward to discovering the cultural diversity among the various nationalities involved in this global minor project, which will enhance my understanding of how different perspectives shape the industry.
 
+Work Philosophy:
+
+I believe that teamwork is essential, and I place great importance on creating a collaborative environment where everyone feels comfortable and valued. When approaching projects, I like to start by organizing my thoughts through writing and sketching, ensuring I have a clear roadmap. What excites me most about the IT industry is the limitless potential to create innovative programs.
 
 [André Soares CV-Resume.pdf](https://github.com/user-attachments/files/16993331/Andre.Soares.CV.pdf)
 
