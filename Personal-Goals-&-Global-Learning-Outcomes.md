@@ -45,6 +45,8 @@ I plan to conduct in-depth research on eco-friendly technologies and apply this 
 ## 4. Expand Cultural Understanding
 I will continue to observe and adapt to the cultural dynamics of our international team, learning how different cultural backgrounds affect collaboration and communication.
 
+![image](https://github.com/user-attachments/assets/b03043a0-f459-4bb7-8681-b9bd45813401)
+
 
 
 
