@@ -26,23 +26,19 @@ You are entrepreneurial regarding your IT assignments and personal development w
 
 # Personal Goals for the Project
 
-## 1. Improve Technical Skills
-I aim to deepen my understanding of technologies used in the project, specifically focusing on **power generation systems** and **tracking software** for the bicycles.
-![image](https://github.com/user-attachments/assets/733a88ee-b9b3-4eef-8262-b285094caff0)
 
-
-## 2. Enhance Teamwork and Leadership
-I will take on a leadership role for a key part of the project and work to ensure all team members contribute effectively to building the bicycle-powered vacuum cleaner system.
+## 1. Enhance Teamwork and Leadership
+I will take on a leadership role for a key part of the project and work to ensure all team members contribute effectively to building the possible project of a bicycle-powered vacuum cleaner system.
 ![image](https://github.com/user-attachments/assets/c5db8a6d-9440-4d84-82c3-614f7e5c8287)
 
 
-## 3. Increase Research and Analytical Abilities
+## 2. Increase Research and Analytical Abilities
 I plan to conduct in-depth research on eco-friendly technologies and apply this knowledge to improve the efficiency of the project design.
 ![image](https://github.com/user-attachments/assets/04f1f757-5b6c-4aa9-a537-eff16b4a30a9)
 
 
 
-## 4. Expand Cultural Understanding
+## 3. Expand Cultural Understanding
 I will continue to observe and adapt to the cultural dynamics of our international team, learning how different cultural backgrounds affect collaboration and communication.
 
 ![image](https://github.com/user-attachments/assets/b03043a0-f459-4bb7-8681-b9bd45813401)
