@@ -47,8 +47,4 @@ I will continue to observe and adapt to the cultural dynamics of our internation
 
 
 
-## 5. Develop Entrepreneurial Thinking
-I aim to think beyond just technical solutions and consider the broader implications of how this project could be implemented in real-world communities, assessing potential business models.
-
-
 
