@@ -28,7 +28,7 @@ You are entrepreneurial regarding your IT assignments and personal development w
 
 
 ## 1. Enhance Teamwork and Leadership
-I will take on a leadership role for a key part of the project and work to ensure all team members contribute effectively to building the possible project of a bicycle-powered vacuum cleaner system.
+I will take on a leadership role for a key part of the project and work to ensure all team members contribute effectively to building the possible project of a bicycle-powered vacuum cleaner system. As that is our preferred choice till now.
 ![image](https://github.com/user-attachments/assets/c5db8a6d-9440-4d84-82c3-614f7e5c8287)
 
 
