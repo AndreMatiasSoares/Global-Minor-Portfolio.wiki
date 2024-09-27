@@ -24,7 +24,7 @@ You are entrepreneurial regarding your IT assignments and personal development w
 - **IT professional**: You examine what type of professional you want to be in the long term. You perceive which fields of work and types of positions you are attracted to, and you clearly visualize how you can differentiate yourself from others in the branch.
 - **Intercultural**: You can define your own personal cultural profile by using different cultural dimensions and understand the relativism of cultures by interpreting the behaviors of others within their cultural framework.
 
-# Personal Goals for the Project
+# Personal Goals/Development for the Project
 
 
 ## 1. Enhance Teamwork and Leadership
