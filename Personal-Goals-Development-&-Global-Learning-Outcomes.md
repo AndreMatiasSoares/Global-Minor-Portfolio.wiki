@@ -28,12 +28,12 @@ You are entrepreneurial regarding your IT assignments and personal development w
 
 
 ## 1. Enhance Teamwork and Leadership
-I will take on a leadership role for a key part of the project and work to ensure all team members contribute effectively to building the possible project of a bicycle-powered vacuum cleaner system. As that is our preferred choice until now.
+I will take on a leadership role for a key part of the project, aiming to ensure all team members contribute effectively. Currently, I feel I need to strengthen my ability to inspire others. I plan to use the STARR method to reflect on this process regularly.
 ![image](https://github.com/user-attachments/assets/c5db8a6d-9440-4d84-82c3-614f7e5c8287)
 
 
 ## 2. Increase Research and Analytical Abilities
-I plan to conduct in-depth research on eco-friendly technologies and apply this knowledge to improve the efficiency of the project design.
+I plan to conduct in-depth research on eco-friendly technologies. By scheduling regular sessions and seeking feedback from experts, I aim to deepen my analytical skills, ensuring our project design is both efficient and innovative. Reflecting on my findings using Borton’s model will help me understand their significance.
 ![image](https://github.com/user-attachments/assets/04f1f757-5b6c-4aa9-a537-eff16b4a30a9)
 
 
