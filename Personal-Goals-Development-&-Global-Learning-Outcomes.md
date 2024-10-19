@@ -53,7 +53,55 @@ I will focus on enhancing my presentation skills. I aim to improve my ability to
 
 
 Holland:
+For your portfolio, I'd suggest organizing the four key reflection points (presentation skills, teamwork and leadership, research and analytical abilities, and cultural understanding) in a clear, structured format. Here's a possible approach to help you reflect on your progress over the past three weeks:
 
+---
+
+### 1. **Presentation Skills**  
+**Week 1**  
+In the first week, my presentation skills were put to the test right from the start. We had a quick task to create and present a topic within 30 minutes, which pushed me to organize my ideas clearly and present them efficiently. The feedback from my teammates was helpful in refining my communication approach, ensuring I engaged the audience with relevant content.
+
+**Week 2**  
+By the second week, I had the opportunity to present again, this time in front of Spanish and Erasmus students who were new to our project. Despite the surprise, I felt more confident, and the presentation was well-received. This helped me realize how much preparation and focus can impact a successful delivery, even in unexpected circumstances.
+
+**Week 3**  
+During our final project presentations in Week 3, I applied the feedback I received and focused on a well-structured narrative for our project scope. The experience of presenting multiple times helped me fine-tune my delivery, making me more articulate and confident when explaining our project ideas and findings.
+
+---
+
+### 2. **Teamwork and Leadership**  
+**Week 1**  
+From the outset, I contributed by helping to shape the project scope and planning. My role involved ensuring the team stayed organized and focused, which helped set the foundation for the rest of the project. I found myself stepping into a leadership role, balancing the contributions of different team members.
+
+**Week 2**  
+The introduction of my concept of a giant vacuum cleaner powered by bicycles demonstrated my leadership in innovation and practical execution. I worked on ensuring the team understood the technical aspects and explored feasibility, guiding the team through the research. This gave me insight into managing team dynamics and decision-making.
+
+**Week 3**  
+In the final week, I worked closely with the team to finalize the research paper and project plan. I focused on maintaining team morale during our busiest days and contributed to the successful completion of the project. This experience reinforced the importance of adaptability and communication in team leadership, especially under tight deadlines.
+
+---
+
+### 3. **Research and Analytical Abilities**  
+**Week 1**  
+During the first week, I conducted research on emerging technologies for our project. This initial phase allowed me to dig into AI developments and apply these insights to our scope. I learned the importance of filtering relevant information to support the project goals effectively.
+
+**Week 2**  
+In Week 2, my research expanded into how AI and other technologies can be used to solve ecological problems, particularly invasive species. I explored practical applications of technology and brought these findings to the team, which helped refine our project’s technical depth.
+
+**Week 3**  
+In the third week, I was heavily involved in gathering research insights for our FEDEX project. This phase required me to analyze various perspectives on space colonization and condense the findings into key takeaways that guided our project direction. The iterative process of research and revision helped me enhance my analytical skills.
+
+---
+
+### 4. **Cultural Understanding**  
+**Week 1**  
+The exposure to Dutch culture during our trip to Amsterdam and the experience of tasting local foods was an eye-opener to how integral cultural elements are in everyday life. These experiences fostered my curiosity and appreciation for cultural differences.
+
+**Week 2**  
+In Week 2, I started noticing the distinct cultural differences between the Dutch and Belgians, particularly in communication styles. This observation helped me become more mindful of how cultural nuances affect teamwork and collaboration, especially in an international environment.
+
+**Week 3**  
+Attending local religious events during Week 3 deepened my understanding of the cultural landscape. The experience of sharing a meal with locals gave me insight into the community’s traditions and values, enriching my perspective on cultural diversity and interaction.
 
 
 Spain:
