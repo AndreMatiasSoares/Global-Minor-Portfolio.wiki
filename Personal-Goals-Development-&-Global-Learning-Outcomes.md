@@ -49,4 +49,6 @@ I will continue to observe and adapt to the cultural dynamics of our internation
 
 I will focus on enhancing my presentation skills. I aim to improve my ability to structure information concisely and engage my audience more effectively. To track this, I will gather feedback after key presentations and integrate it into future ones. This will also help me prepare for surprise presentations and maintain composure under pressure.
 
+![image](https://github.com/user-attachments/assets/58fdcb9e-04a6-4cd4-954a-1d9dd0659fa5)
+
 
