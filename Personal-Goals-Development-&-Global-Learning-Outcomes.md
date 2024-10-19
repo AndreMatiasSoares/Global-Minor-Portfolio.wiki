@@ -52,3 +52,30 @@ I will focus on enhancing my presentation skills. I aim to improve my ability to
 ![image](https://github.com/user-attachments/assets/58fdcb9e-04a6-4cd4-954a-1d9dd0659fa5)
 
 
+Holland:
+
+
+
+Spain:
+
+**Presentation Skills:** I’ve been exposed to different cultural contexts and adjusted to impromptu situations, like the surprise presentation to the Spanish and Erasmus students. Despite being unprepared, my team successfully delivered the presentation, which shows that I’ve improved in handling pressure and communicating effectively on the spot.
+
+**Teamwork and Leadership:** I've stepped into leadership roles in various capacities, from guiding my team during the FedEx project pivot to managing my role in prototyping during the AI Hackathon. Leading the discussions, handling last-minute changes, and ensuring everyone participated effectively demonstrates my growing confidence in leadership and fostering teamwork.
+
+**Research and Analytical Abilities:** My exploration of eco-friendly technologies for the water hyacinth project and my engagement with biological and technological approaches reflect a more in-depth analysis. I’ve been combining research with real-world application, experimenting with tools like AI and drones, which is helping me refine my analytical skills.
+
+**Cultural Understanding:** Attending local religious events, lunches with locals, and working with an international team have expanded my cultural insights. I’re becoming more adaptable and culturally aware, appreciating how different cultural backgrounds shape communication styles and collaboration.
+
+Austria:
+
+Belgium:
+
+South Africa:
+
+
+
+
+
+
+
+
