@@ -53,9 +53,7 @@ I will focus on enhancing my presentation skills. I aim to improve my ability to
 
 
 Holland:
-For your portfolio, I'd suggest organizing the four key reflection points (presentation skills, teamwork and leadership, research and analytical abilities, and cultural understanding) in a clear, structured format. Here's a possible approach to help you reflect on your progress over the past three weeks:
 
----
 
 ### 1. **Presentation Skills**  
 **Week 1**  
