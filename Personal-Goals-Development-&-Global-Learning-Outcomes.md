@@ -55,9 +55,35 @@ My presentation skills have grown considerably. We did some little presentations
 
 # Austria:
 
+**Teamwork and Leadership:** I took on multiple initiatives, especially with technical explanations around Docker and the CP210x driver, which allowed me to both demonstrate leadership and help my team work independently on critical project components. Being involved in team presentations and coordinating technical information with teammates has increased my confidence in inspiring and organizing others toward our common goal.
+
+Key Growth: Building a foundation of trust within my team has made me feel more influential as a leader. Moving forward, I aim to keep this momentum by using feedback from my team to further strengthen my leadership presence.
+
+**Research and Analytical Abilities:** My research into Mosquitto, MQTT, and the CP210x drivers deepened my technical knowledge and analytical skills. This enabled me to understand essential components that drive our IoT system’s connectivity and functionality. Additionally, investigating eco-friendly technologies and the practical applications of AI has refined my ability to assess the relevance of information for our project. By experimenting with various tech setups and debugging different sensors, I’ve demonstrated problem-solving skills and feel more confident making informed decisions regarding device setup and project design.
+
+Key Growth: I’m happy with the initiative I’ve shown in researching complex topics, like Docker, and applying what I’ve learned. Using structured reflection on these insights will help deepen my understanding and guide my next steps in research.
+
+**Cultural Understanding:** I’ve actively engaged in team social events and reflected on communication styles during group dinners and trips, which has helped me adapt to different perspectives within our international team. Discussions with my peers from various cultural backgrounds and presenting information in a way that accommodates an international audience have definitely improved my ability to communicate effectively in a diverse setting. Working closely with people from different backgrounds has made me more aware of how cultural diversity enhances collaboration.
+
+Key Growth: I feel I’m becoming more adaptable and empathetic in cross-cultural settings, which is helping me build an inclusive environment in our team. Continuing to participate in these cross-cultural activities will help me deepen my understanding and better tailor my leadership and teamwork approaches to different perspectives.
+
+**Presentation Skills:** By presenting technical aspects, like the ESP32 functionalities and temperature sensor applications, I’ve improved my confidence and clarity in delivering information. Feedback from lecturers and positive responses from an international audience on Teams have confirmed that my ability to engage different audiences is improving. I’ve managed both prepared and impromptu presentations, which has helped me build resilience under pressure.
+
+Key Growth: I’m seeing improvement in structuring my content and using techniques to engage my audience. I plan to gather more feedback after each presentation to refine my delivery further and enhance my composure for high-stakes presentations.
+
 # Belgium:
 
+**Teamwork and Leadership:**
+**Research and Analytical Abilities:**
+**Cultural Understanding:**
+**Presentation Skills:**
+
 # South Africa:
+
+**Teamwork and Leadership:**
+**Research and Analytical Abilities:**
+**Cultural Understanding:**
+**Presentation Skills:**
 
 
 
